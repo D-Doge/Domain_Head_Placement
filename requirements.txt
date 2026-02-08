@@ -1,0 +1,16 @@
+# Core deep learning (GPU build of PyTorch must be installed manually first)
+torch
+torchvision
+
+# Logging and monitoring
+tensorboard>=2.12  # >= means allow newer versions too
+
+# Data handling
+numpy>=1.23
+Pillow>=9.5   # image loading
+
+# Evaluation metrics
+scikit-learn>=1.2
+
+# Optional (progress bar)
+tqdm>=4.65

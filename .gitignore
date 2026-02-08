@@ -1,0 +1,75 @@
+# -------------------------
+# Python
+# -------------------------
+__pycache__/
+*.py[cod]
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# -------------------------
+# Virtual environments
+# -------------------------
+.env
+.venv
+env/
+venv/
+ENV/
+.ipynb_checkpoints/
+
+# -------------------------
+# IDEs & Editors
+# -------------------------
+.vscode/
+.idea/
+*.swp
+
+# -------------------------
+# OS Files
+# -------------------------
+.DS_Store
+Thumbs.db
+
+# -------------------------
+# PyTorch / Deep Learning
+# -------------------------
+# Model checkpoints
+*.pth
+*.pt
+*.ckpt
+
+# Training runs / logs
+logs/
+runs/          # TensorBoard
+wandb/         # Weights & Biases
+lightning_logs/
+
+# Datasets (optional – keep if you don’t want to upload large data)
+datasets/
+*.zip
+*.tar
+*.tar.gz
+
+# -------------------------
+# Jupyter
+# -------------------------
+.ipynb_checkpoints
+*.ipynb_convert
+
+# -------------------------
+# Profiling / Debug
+# -------------------------
+.prof
+*.log
+*.out
+
+# -------------------------
+# Caches
+# -------------------------
+.cache/
+*.pkl
+
+/src/temp_test.py
